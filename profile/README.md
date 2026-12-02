@@ -12,7 +12,7 @@
 
 > **Modern, zero-config toolchain for Free Pascal.**
 
-[nikrun.dev](https://nikrun.dev) · [CLI](https://github.com/nikrun/cli) · [SDKs](https://github.com/nikrun/sdk) · [VS Code Extension](https://github.com/nikrun/vscode) · [GitHub Action](https://github.com/nikrun/github-setup-nik) · [Website](https://github.com/nikrun/web) · [Examples](https://github.com/nikrun/examples)
+[nikrun.dev](https://nikrun.dev) · [CLI](https://github.com/nikrun/cli) · [SDKs](https://github.com/nikrun/sdk) · [VS Code Extension](https://github.com/nikrun/vscode) · [GitHub Action](https://github.com/nikrun/github-setup) · [Website](https://github.com/nikrun/web) · [Examples](https://github.com/nikrun/examples)
 
 ---
 
@@ -55,7 +55,7 @@ nik build -p release           # Auto-install pinned Free Pascal SDK & compile o
 | **[`nikrun/cli`](https://github.com/nikrun/cli)** | **Nikrun CLI (`nik`)** — Standalone native toolchain, SDK manager, `nik.yaml` build system, package manager, and `nik lsp` for Free Pascal. |
 | **[`nikrun/sdk`](https://github.com/nikrun/sdk)** | **Nikrun SDKs** — Automated, SHA-256-verified portable Free Pascal toolchains (`3.2.2`–`3.3.1`) for Windows, Linux, and macOS (`x86_64` & `aarch64`). |
 | **[`nikrun/vscode`](https://github.com/nikrun/vscode)** | **Nikrun for VS Code** — Official Visual Studio Code extension (`nikrun.vscode`) powered by `nik lsp`. |
-| **[`nikrun/github-setup-nik`](https://github.com/nikrun/github-setup-nik)** | **Nikrun GitHub Action** — Official GitHub Action (`uses: nikrun/github-setup-nik@v1`) for Free Pascal & Object Pascal CI workflows. |
+| **[`nikrun/github-setup`](https://github.com/nikrun/github-setup)** | **Nikrun GitHub Action** — Official GitHub Action (`uses: nikrun/github-setup@v1`) for Free Pascal & Object Pascal CI workflows. |
 | **[`nikrun/examples`](https://github.com/nikrun/examples)** | **Nikrun Examples** — Small, self-contained Free Pascal & Object Pascal projects (build, test, run) that show what Nikrun can do. |
 | **[`nikrun/web`](https://github.com/nikrun/web)** | **Nikrun Website & Docs** — Official [nikrun.dev](https://nikrun.dev) landing page, documentation, and CLI installer endpoints. |
 | **[`nikrun/brand`](https://github.com/nikrun/brand)** | **Nikrun Brand Assets** — Canonical vector marks, lockups, application icons, favicons, and social preview cards. |
