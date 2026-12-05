@@ -22,7 +22,7 @@
 - **Instant Multi-Version & Multi-Arch SDKs:** Run Free Pascal `3.2.2`, `3.2.4`, `fixes_3_2`, and nightly `3.3.1` side by side in seconds across Windows, Linux, and macOS (`x86_64` & `aarch64`, including native Windows ARM64).
 - **Declarative `nik.yaml` & `nik.lock`:** One clean manifest for programs, shared libraries, and packages — with profiles, OS/CPU overlays, and SHA-256 lockfile-pinned dependencies.
 - **Zero-Config `nik lsp` & VS Code:** Live Free Pascal compiler diagnostics on unsaved buffers, `Go to Definition` deep into bundled RTL sources, and status-bar SDK/profile switchers via **Nikrun for VS Code** (`nikrun.vscode`).
-- **Built for CI/CD & AI Agents:** Deterministic `--json` diagnostics, automatic `CI`/`NO_COLOR` detection, and worktree-safe checkout caches (`.nik/cache/`).
+- **Built for CI/CD & AI Agents:** Deterministic `--json` diagnostics, automatic `CI`/`NO_COLOR` detection, worktree-safe checkout caches (`.nik/cache/`), official Agent Skills ([`nikrun/skills`](https://github.com/nikrun/skills)), and LLM-ready docs ([`llms.txt`](https://nikrun.dev/llms.txt)).
 
 ---
 
@@ -56,6 +56,7 @@ nik build -p release           # Auto-install pinned Free Pascal SDK & compile o
 | **[`nikrun/sdk`](https://github.com/nikrun/sdk)** | **Nikrun SDKs** — Automated, SHA-256-verified portable Free Pascal toolchains (`3.2.2`–`3.3.1`) for Windows, Linux, and macOS (`x86_64` & `aarch64`). |
 | **[`nikrun/vscode`](https://github.com/nikrun/vscode)** | **Nikrun for VS Code** — Official Visual Studio Code extension (`nikrun.vscode`) powered by `nik lsp`. |
 | **[`nikrun/github-setup`](https://github.com/nikrun/github-setup)** | **Nikrun GitHub Action** — Official GitHub Action (`uses: nikrun/github-setup@v1`) for Free Pascal & Object Pascal CI workflows. |
+| **[`nikrun/skills`](https://github.com/nikrun/skills)** | **Nikrun Agent Skills** — Official Agent Skills teaching AI coding agents how to use the `nik` CLI, portable Free Pascal SDKs, `nik.yaml`, packages, and tests. |
 | **[`nikrun/examples`](https://github.com/nikrun/examples)** | **Nikrun Examples** — Small, self-contained Free Pascal & Object Pascal projects (build, test, run) that show what Nikrun can do. |
 | **[`nikrun/web`](https://github.com/nikrun/web)** | **Nikrun Website & Docs** — Official [nikrun.dev](https://nikrun.dev) landing page, documentation, and CLI installer endpoints. |
 | **[`nikrun/brand`](https://github.com/nikrun/brand)** | **Nikrun Brand Assets** — Canonical vector marks, lockups, application icons, favicons, and social preview cards. |
