@@ -5,10 +5,9 @@
   </picture>
 </p>
 
-[![nik CLI Build](https://github.com/nikrun/cli/actions/workflows/build.yml/badge.svg)](https://github.com/nikrun/cli/actions/workflows/build.yml)
-[![Free Pascal SDKs](https://github.com/nikrun/sdk/actions/workflows/build-fpc-sdk.yml/badge.svg)](https://github.com/nikrun/sdk/actions/workflows/build-fpc-sdk.yml)
-[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](https://github.com/nikrun/cli/blob/main/LICENSE)
-[![Website: nikrun.dev](https://img.shields.io/badge/website-nikrun.dev-0b0e14)](https://nikrun.dev)
+[![CLI](https://img.shields.io/github/actions/workflow/status/nikrun/cli/build.yml?branch=main&label=CLI)](https://github.com/nikrun/cli/actions/workflows/build.yml)
+[![SDKs](https://img.shields.io/github/actions/workflow/status/nikrun/sdk/build-fpc-sdk.yml?branch=main&label=SDKs)](https://github.com/nikrun/sdk/actions/workflows/build-fpc-sdk.yml)
+[![VS Code Extension](https://img.shields.io/github/actions/workflow/status/nikrun/vscode/build.yml?branch=main&label=VS%20Code%20Extension)](https://github.com/nikrun/vscode/actions/workflows/build.yml)
 
 > **Modern, zero-config toolchain for Free Pascal.**
 
