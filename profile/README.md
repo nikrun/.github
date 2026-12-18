@@ -26,7 +26,7 @@ Read the full documentation at **[nikrun.dev/docs](https://nikrun.dev/docs/)**:
 - [CLI Reference](https://nikrun.dev/docs/reference/cli) · [Manifest & Lockfile Reference](https://nikrun.dev/docs/reference/manifest)
 
 ```bash
-# Install nik (Windows: irm https://nikrun.dev/install.ps1 | iex)
+# Install nik (Windows: winget install Nikrun.Cli  or  irm https://nikrun.dev/install.ps1 | iex)
 curl -fsSL https://nikrun.dev/install.sh | bash
 
 nik init hello-nikrun && cd hello-nikrun
