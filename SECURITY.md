@@ -14,7 +14,7 @@ Instead, report suspected vulnerabilities privately through GitHub's built-in **
 
 When submitting a report, please include:
 
-1. Affected component, version (e.g., `nik --version`), and operating system / architecture.
+1. Affected component, version (e.g., `nik self version`), and operating system / architecture.
 2. Minimal steps or `nik.yaml` manifest required to reproduce the issue.
 3. Expected security impact.
 
